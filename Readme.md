@@ -219,7 +219,7 @@ uvicorn api.main:app --reload
 
 ### Option 2 : Avec Docker (Recommandé)
 
-prérequis : avoir docker installé et avoir les images greentech-streamlit.tar ; greentch-api.tar que nous avons construit et partagé
+prérequis : avoir docker installé et avoir les images greentech-streamlit.tar ; greentch-api.tar que nous avons construit et partagé.
 
 ```bash
 # charger l'image de l'application
